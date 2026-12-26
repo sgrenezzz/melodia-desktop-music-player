@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# PyInstaller 构建产物
+build/
+dist/
+*.spec
+
+# 本地运行与测试临时数据
+.scratch/Music/
+.scratch/covers/
+.scratch/appdata/
+.scratch/appdata_test/
+.scratch/tone.wav
+.scratch/slider_test*.png
+.scratch/crop_*.png
+
+# 工作区辅助数据
+.workbuddy/
